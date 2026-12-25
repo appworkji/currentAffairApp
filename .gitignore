@@ -6,6 +6,7 @@ node_modules/
 # Expo
 .expo/
 dist/
+build/
 web-build/
 expo-env.d.ts
 
@@ -21,17 +22,30 @@ expo-env.d.ts
 # Metro
 .metro-health-check*
 
-# debug
+# debug & logs
+*.log
 npm-debug.*
 yarn-debug.*
 yarn-error.*
+pnpm-debug.*
 
-# macOS
+# OS & temporary files
 .DS_Store
+Thumbs.db
+*.tmp
+*.temp
 *.pem
 
-# local env files
-.env*.local
+# IDE / editor
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Environment files (keep .env.example tracked if added)
+.env
+.env.*
+!.env.example
 
 # typescript
 *.tsbuildinfo

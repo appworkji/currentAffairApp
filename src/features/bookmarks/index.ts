@@ -1,0 +1,1 @@
+export { getBookmarkedArticles } from './selectors';
